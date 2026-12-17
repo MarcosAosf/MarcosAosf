@@ -74,16 +74,37 @@
   <img src="assets/quote-deployments.svg" width="100%" alt="Operações em andamento" />
 </p>
 
-| Operação / Repositório | Briefing Técnico | Stack &amp; Perfil |
-| :--- | :--- | :--- |
-| 📹 **Infraestrutura CFTV IP &amp; Fibra — Campus INPE** | Implantação de videomonitoramento IP corporativo em campus de ~11,6M m²: câmeras Hikvision, enlaces ópticos, racks, parametrização de VMS, rotinas de auditoria e 99.9% uptime. | `CFTV IP` `Hikvision` `Fibra Óptica` `VMS` `Racks` |
-| 📡 **[CDPR-SCAN](https://github.com/MarcosAosf/CDPR-SCAN)** | Mapeamento passivo de switches e topologia conectada à estação via pacotes CDP/LLDP com launcher interativo UAC para Windows e Linux. | `Python` `Scapy` `Rich` `Batch` `L2 Raw` |
-| 🌐 **[NetOps-AutoPilot](https://github.com/MarcosAosf/netops-autopilot)** | Framework de automação de redes multi-vendor (Cisco, Mikrotik) com rotinas de backup automatizado SHA256, diff e provisionamento Jinja2. | `Python` `Netmiko` `Scapy` `Jinja2` `Cisco` |
-| 🖥️ **[Cisco Network Simulator](https://github.com/MarcosAosf/cisco-network-simulator)** | Dashboard interativo para treinamento em redes com simulador CLI Cisco IOS em tempo real. [👉 Live Demo](https://marcosaosf.github.io/cisco-network-simulator/) | `Cisco IOS` `React` `Tailwind` `CLI Engine` |
-| 📊 **[NetPulse-3D](https://github.com/MarcosAosf/netpulse-3d)** | Cockpit 3D em tempo real para observabilidade de topologia de redes cloud e telemetria SOC. [👉 Live Demo](https://marcosaosf.github.io/netpulse-3d/) | `Three.js` `WebGL` `Canvas 60FPS` `SRE` |
-| 🛡️ **[bash-hardening](https://github.com/MarcosAosf/bash-hardening)** | Ferramenta de blindagem e auditoria de infraestrutura Linux, gestão de UFW/IPTables e análise de logs contra anomalias. | `Bash` `Hardening` `Firewall` `SysAdmin` |
-| 🐝 **[ProjetoMeliponicultura](https://github.com/MarcosAosf/ProjetoMeliponicultura)** | Aplicação web interativa para preservação e catalogação de meliponíneos e sistemas ecológicos. | `JavaScript` `HTML5` `CSS3` `PowerShell` |
-| 💻 **[cyberaosf](https://github.com/MarcosAosf/cyberaosf)** | Quartel-general digital: portfólio completo com terminal interativo, labs e certificações. [👉 Ver Portfólio](https://marcosaosf.github.io/cyberaosf/) | `HTML5` `Vanilla JS` `Matrix Canvas` `i18n` |
+<p align="center">
+  <a href="https://github.com/MarcosAosf/netops-autopilot"><img src="assets/project-netops-autopilot.svg" width="49%" alt="NetOps-AutoPilot — Automação de redes multivendor com backup e comparação de configurações." /></a>
+  <a href="https://github.com/MarcosAosf/netpulse-3d"><img src="assets/project-netpulse-3d.svg" width="49%" alt="NetPulse-3D — Topologia de redes em 3D com telemetria em tempo real para ambientes cloud." /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/MarcosAosf/cisco-network-simulator"><img src="assets/project-cisco-network-simulator.svg" width="49%" alt="Cisco Network Simulator — Simulador de terminal Cisco IOS para praticar comandos e configurar redes." /></a>
+  <a href="https://github.com/MarcosAosf/CDPR-SCAN"><img src="assets/project-CDPR-SCAN.svg" width="49%" alt="CDPR-SCAN — Identifica switches e portas da rede local a partir de anúncios CDP e LLDP." /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/MarcosAosf/bash-hardening"><img src="assets/project-bash-hardening.svg" width="49%" alt="bash-hardening — Auditoria de servidores Linux, análise de logs e gestão de regras de firewall." /></a>
+  <a href="https://github.com/MarcosAosf/cyberaosf"><img src="assets/project-cyberaosf.svg" width="49%" alt="CyberAOSF — Portfólio com terminal interativo, laboratórios e certificações." /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/MarcosAosf/ProjetoMeliponicultura"><img src="assets/project-ProjetoMeliponicultura.svg" width="49%" alt="ProjetoMeliponicultura — Catálogo interativo de abelhas sem ferrão e dos ecossistemas em que vivem." /></a>
+  <a href="https://github.com/MarcosAosf/BioCode-Studio"><img src="assets/project-BioCode-Studio.svg" width="49%" alt="BioCode Studio — Site da BioCode Studio para projetos de biologia, pesquisa e consultoria ambiental." /></a>
+</p>
+
+<p align="center">
+  <strong>Demos</strong> · <a href="https://marcosaosf.github.io/cisco-network-simulator/">Cisco Network Simulator</a> · <a href="https://marcosaosf.github.io/netpulse-3d/">NetPulse-3D</a> · <a href="https://marcosaosf.github.io/cyberaosf/">CyberAOSF</a>
+  <br><a href="https://github.com/MarcosAosf?tab=repositories">Ver todos os repositórios →</a>
+</p>
+
+<details>
+<summary>Infraestrutura CFTV IP e fibra óptica — Campus INPE</summary>
+
+Implantação de videomonitoramento IP corporativo em campus de ~11,6M m²: câmeras Hikvision, enlaces ópticos, racks, parametrização de VMS, rotinas de auditoria e 99.9% uptime.
+
+</details>
 
 <br>
 
