@@ -58,7 +58,7 @@
 </p>
 
 <!-- SEÇÃO 03: DEPLOYMENTS -->
-<img src="assets/header-03-deployments.svg" width="100%" alt="03 // DEPLOYMENTS" />
+<img src="assets/header-03-deployments.svg" width="100%" alt="03 // DEPLOYMENTS / PROJETOS" />
 
 <p align="center">
   <img src="assets/quote-deployments.svg" width="100%" alt="Operações em andamento" />

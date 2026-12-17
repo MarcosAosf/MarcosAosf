@@ -23,13 +23,13 @@
   <rect x="0" y="12" width="5" height="32" rx="2" fill="#F59E0B"/>
   
   <!-- Number & Title -->
-  <text x="20" y="34" fill="#A855F7" font-size="16" font-weight="900" class="mono" filter="url(#glowHead_02)">02</text>
-  <text x="52" y="34" fill="#F59E0B" font-size="15" font-weight="700" class="mono">//</text>
-  <text x="75" y="34" fill="#E2E8F0" font-size="15" font-weight="800" letter-spacing="1.5" class="mono">ARSENAL</text>
+  <text x="20" y="36" fill="#A855F7" font-size="23" font-weight="900" class="mono" filter="url(#glowHead_02)">02</text>
+  <text x="60" y="36" fill="#F59E0B" font-size="22" font-weight="700" class="mono">//</text>
+  <text x="98" y="36" fill="#E2E8F0" font-size="22" font-weight="800" letter-spacing="1.5" class="mono">ARSENAL</text>
 
   <!-- Dynamic Guideline Line -->
-  <line x1="162" y1="30" x2="715" y2="30" stroke="url(#gradLine_02)" stroke-width="1.2"/>
-  <circle cx="162" cy="30" r="2.5" fill="#A855F7"/>
+  <line x1="223" y1="30" x2="715" y2="30" stroke="url(#gradLine_02)" stroke-width="1.2"/>
+  <circle cx="223" cy="30" r="2.5" fill="#A855F7"/>
 
   <!-- Right Technical Badge Tag -->
   <rect x="725" y="16" width="120" height="24" rx="3" fill="#0F0D18" stroke="#251E3B" stroke-width="1"/>
