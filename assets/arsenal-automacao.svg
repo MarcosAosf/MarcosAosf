@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="276" viewBox="0 0 440 276">
+<title>AUTOMAÇÃO &amp; DESENVOLVIMENTO</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".65"><stop stop-color="#231437"/><stop offset=".55" stop-color="#100E1C"/><stop offset="1" stop-color="#0C0B13"/></linearGradient>
+<pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M12 0H0V12" fill="none" stroke="#B68AFF" opacity=".14"/></pattern>
+</defs>
+<style>@media(prefers-reduced-motion:no-preference){
+.flow{animation:flow 2s linear infinite}@keyframes flow{to{stroke-dashoffset:-106}}
+.led{animation:blink 1.8s infinite}@keyframes blink{40%,65%{opacity:.1}}
+.sweep{transform-origin:24px 24px;animation:spin 4s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.type{stroke-dasharray:12;animation:type 2.5s steps(3) infinite}@keyframes type{0%,15%{stroke-dashoffset:12}70%,100%{stroke-dashoffset:0}}}</style>
+<rect x="1" y="1" width="438" height="274" rx="13" fill="url(#bg)" stroke="#4D336C"/>
+<rect x="300" y="7" width="132" height="69" fill="url(#grid)"/>
+<path d="M19 2H94M18 75H91" stroke="#FFBF57" stroke-width="2"/>
+<path d="M91 75H420" stroke="#47315F"/>
+<g transform="translate(369 13)" color="#FFBF57" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" fill="none"><rect x="2" y="6" width="44" height="36" rx="5"/><path d="M2 15h44M8 10h1m4 0h1M9 23l5 5-5 5"/><path class="type" d="M19 31h4m4 0h4m4 0h4" stroke-width="3"/></g>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="18" y="26" fill="#FFBF57" font-family="Consolas,monospace" font-size="12" letter-spacing="2">02.04 // DEV</text>
+<text x="17" y="56" font-size="20" font-weight="700" fill="#F5F3FF">Automação &amp; Desenvolvimento</text>
+<g fill="#EDE9F8" font-size="14" font-weight="500">
+<rect x="18" y="91" width="301.20000000000005" height="27" rx="6" fill="#FFBF57" fill-opacity=".075" stroke="#FFBF57" stroke-opacity=".32"/><text x="168.60000000000002" y="109.5" text-anchor="middle">Python (Netmiko, Scapy, NumPy, Pandas)</text><rect x="326.20000000000005" y="91" width="40" height="27" rx="6" fill="#FFBF57" fill-opacity=".075" stroke="#FFBF57" stroke-opacity=".32"/><text x="346.20000000000005" y="109.5" text-anchor="middle">Git</text>
+<rect x="18" y="126" width="121.09999999999998" height="27" rx="6" fill="#FFBF57" fill-opacity=".075" stroke="#FFBF57" stroke-opacity=".32"/><text x="78.54999999999998" y="144.5" text-anchor="middle">Bash Scripting</text><rect x="146.09999999999997" y="126" width="93.19999999999999" height="27" rx="6" fill="#FFBF57" fill-opacity=".075" stroke="#FFBF57" stroke-opacity=".32"/><text x="192.69999999999996" y="144.5" text-anchor="middle">PowerShell</text><rect x="246.29999999999995" y="126" width="130.5" height="27" rx="6" fill="#FFBF57" fill-opacity=".075" stroke="#FFBF57" stroke-opacity=".32"/><text x="311.54999999999995" y="144.5" text-anchor="middle">Three.js WebGL</text>
+<rect x="18" y="161" width="145" height="27" rx="6" fill="#FFBF57" fill-opacity=".075" stroke="#FFBF57" stroke-opacity=".32"/><text x="90.5" y="179.5" text-anchor="middle">JavaScript (ES6+)</text><rect x="170" y="161" width="168.89999999999998" height="27" rx="6" fill="#FFBF57" fill-opacity=".075" stroke="#FFBF57" stroke-opacity=".32"/><text x="254.45" y="179.5" text-anchor="middle">GitHub Actions CI/CD</text>
+<rect x="18" y="196" width="231.00000000000006" height="27" rx="6" fill="#FFBF57" fill-opacity=".075" stroke="#FFBF57" stroke-opacity=".32"/><text x="133.50000000000003" y="214.5" text-anchor="middle">IA Generativa &amp; Multi-Agentes</text>
+<rect x="18" y="231" width="63.4" height="27" rx="6" fill="#FFBF57" fill-opacity=".075" stroke="#FFBF57" stroke-opacity=".32"/><text x="49.7" y="249.5" text-anchor="middle">Claude</text><rect x="88.4" y="231" width="58.9" height="27" rx="6" fill="#FFBF57" fill-opacity=".075" stroke="#FFBF57" stroke-opacity=".32"/><text x="117.85000000000001" y="249.5" text-anchor="middle">Codex</text><rect x="154.3" y="231" width="99.1" height="27" rx="6" fill="#FFBF57" fill-opacity=".075" stroke="#FFBF57" stroke-opacity=".32"/><text x="203.85000000000002" y="249.5" text-anchor="middle">Antigravity</text>
+</g></g></svg>

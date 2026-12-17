@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="276" viewBox="0 0 440 276">
+<title>INFRAESTRUTURA &amp; REDES</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".65"><stop stop-color="#231437"/><stop offset=".55" stop-color="#100E1C"/><stop offset="1" stop-color="#0C0B13"/></linearGradient>
+<pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M12 0H0V12" fill="none" stroke="#B68AFF" opacity=".14"/></pattern>
+</defs>
+<style>@media(prefers-reduced-motion:no-preference){
+.flow{animation:flow 2s linear infinite}@keyframes flow{to{stroke-dashoffset:-106}}
+.led{animation:blink 1.8s infinite}@keyframes blink{40%,65%{opacity:.1}}
+.sweep{transform-origin:24px 24px;animation:spin 4s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.type{stroke-dasharray:12;animation:type 2.5s steps(3) infinite}@keyframes type{0%,15%{stroke-dashoffset:12}70%,100%{stroke-dashoffset:0}}}</style>
+<rect x="1" y="1" width="438" height="274" rx="13" fill="url(#bg)" stroke="#4D336C"/>
+<rect x="300" y="7" width="132" height="69" fill="url(#grid)"/>
+<path d="M19 2H94M18 75H91" stroke="#C084FC" stroke-width="2"/>
+<path d="M91 75H420" stroke="#47315F"/>
+<g transform="translate(369 13)" color="#C084FC" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" fill="none"><path d="M6 30 24 8 44 28 24 42 6 30 44 28"/><path class="flow" stroke="white" stroke-dasharray="4 49" d="M6 30 24 8 44 28 24 42 6 30"/><circle cx="6" cy="30" r="4" fill="#27163f"/><circle cx="24" cy="8" r="4" fill="#27163f"/><circle cx="44" cy="28" r="4" fill="#27163f"/><circle cx="24" cy="42" r="4" fill="#27163f"/></g>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="18" y="26" fill="#C084FC" font-family="Consolas,monospace" font-size="12" letter-spacing="2">02.01 // NETWORK</text>
+<text x="17" y="56" font-size="20" font-weight="700" fill="#F5F3FF">Infraestrutura &amp; Redes</text>
+<g fill="#EDE9F8" font-size="14" font-weight="500">
+<rect x="18" y="91" width="195.60000000000002" height="27" rx="6" fill="#C084FC" fill-opacity=".075" stroke="#C084FC" stroke-opacity=".32"/><text x="115.80000000000001" y="109.5" text-anchor="middle">Cisco Switching &amp; Routing</text><rect x="220.60000000000002" y="91" width="69.1" height="27" rx="6" fill="#C084FC" fill-opacity=".075" stroke="#C084FC" stroke-opacity=".32"/><text x="255.15000000000003" y="109.5" text-anchor="middle">TCP/IP</text><rect x="296.70000000000005" y="91" width="47.099999999999994" height="27" rx="6" fill="#C084FC" fill-opacity=".075" stroke="#C084FC" stroke-opacity=".32"/><text x="320.25000000000006" y="109.5" text-anchor="middle">DNS</text><rect x="350.80000000000007" y="91" width="56.8" height="27" rx="6" fill="#C084FC" fill-opacity=".075" stroke="#C084FC" stroke-opacity=".32"/><text x="379.20000000000005" y="109.5" text-anchor="middle">DHCP</text>
+<rect x="18" y="126" width="134.59999999999997" height="27" rx="6" fill="#C084FC" fill-opacity=".075" stroke="#C084FC" stroke-opacity=".32"/><text x="85.29999999999998" y="144.5" text-anchor="middle">VLAN &amp; Trunking</text><rect x="159.59999999999997" y="126" width="162.49999999999997" height="27" rx="6" fill="#C084FC" fill-opacity=".075" stroke="#C084FC" stroke-opacity=".32"/><text x="240.84999999999997" y="144.5" text-anchor="middle">Spanning-Tree (STP)</text>
+<rect x="18" y="161" width="194.30000000000007" height="27" rx="6" fill="#C084FC" fill-opacity=".075" stroke="#C084FC" stroke-opacity=".32"/><text x="115.15000000000003" y="179.5" text-anchor="middle">Cabeamento Estruturado</text><rect x="219.30000000000007" y="161" width="107.8" height="27" rx="6" fill="#C084FC" fill-opacity=".075" stroke="#C084FC" stroke-opacity=".32"/><text x="273.20000000000005" y="179.5" text-anchor="middle">Fibra Óptica</text>
+<rect x="18" y="196" width="181.60000000000002" height="27" rx="6" fill="#C084FC" fill-opacity=".075" stroke="#C084FC" stroke-opacity=".32"/><text x="108.80000000000001" y="214.5" text-anchor="middle">OTDR Anritsu MT9085A</text><rect x="206.60000000000002" y="196" width="102.2" height="27" rx="6" fill="#C084FC" fill-opacity=".075" stroke="#C084FC" stroke-opacity=".32"/><text x="257.70000000000005" y="214.5" text-anchor="middle">Telefonia IP</text>
+<rect x="18" y="231" width="199.39999999999998" height="27" rx="6" fill="#C084FC" fill-opacity=".075" stroke="#C084FC" stroke-opacity=".32"/><text x="117.69999999999999" y="249.5" text-anchor="middle">CFTV IP (Hikvision / VMS)</text><rect x="224.39999999999998" y="231" width="89.1" height="27" rx="6" fill="#C084FC" fill-opacity=".075" stroke="#C084FC" stroke-opacity=".32"/><text x="268.95" y="249.5" text-anchor="middle">Wireshark</text>
+</g></g></svg>

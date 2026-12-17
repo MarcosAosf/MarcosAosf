@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="276" viewBox="0 0 440 276">
+<title>SISTEMAS &amp; DATA CENTER</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".65"><stop stop-color="#231437"/><stop offset=".55" stop-color="#100E1C"/><stop offset="1" stop-color="#0C0B13"/></linearGradient>
+<pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M12 0H0V12" fill="none" stroke="#B68AFF" opacity=".14"/></pattern>
+</defs>
+<style>@media(prefers-reduced-motion:no-preference){
+.flow{animation:flow 2s linear infinite}@keyframes flow{to{stroke-dashoffset:-106}}
+.led{animation:blink 1.8s infinite}@keyframes blink{40%,65%{opacity:.1}}
+.sweep{transform-origin:24px 24px;animation:spin 4s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.type{stroke-dasharray:12;animation:type 2.5s steps(3) infinite}@keyframes type{0%,15%{stroke-dashoffset:12}70%,100%{stroke-dashoffset:0}}}</style>
+<rect x="1" y="1" width="438" height="274" rx="13" fill="url(#bg)" stroke="#4D336C"/>
+<rect x="300" y="7" width="132" height="69" fill="url(#grid)"/>
+<path d="M19 2H94M18 75H91" stroke="#60B5FF" stroke-width="2"/>
+<path d="M91 75H420" stroke="#47315F"/>
+<g transform="translate(369 13)" color="#60B5FF" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" fill="none"><rect x="4" y="5" width="40" height="11" rx="3"/><path d="M10 10.5h12"/><circle class="led" style="animation-delay:-0s" cx="37" cy="10.5" r="2" fill="currentColor"/><rect x="4" y="19" width="40" height="11" rx="3"/><path d="M10 24.5h12"/><circle class="led" style="animation-delay:-0.45s" cx="37" cy="24.5" r="2" fill="currentColor"/><rect x="4" y="33" width="40" height="11" rx="3"/><path d="M10 38.5h12"/><circle class="led" style="animation-delay:-0.9s" cx="37" cy="38.5" r="2" fill="currentColor"/></g>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="18" y="26" fill="#60B5FF" font-family="Consolas,monospace" font-size="12" letter-spacing="2">02.02 // SYSTEMS</text>
+<text x="17" y="56" font-size="20" font-weight="700" fill="#F5F3FF">Sistemas &amp; Data Center</text>
+<g fill="#EDE9F8" font-size="14" font-weight="500">
+<rect x="18" y="91" width="126.69999999999997" height="27" rx="6" fill="#60B5FF" fill-opacity=".075" stroke="#60B5FF" stroke-opacity=".32"/><text x="81.35" y="109.5" text-anchor="middle">Windows Server</text><rect x="151.7" y="91" width="136.7" height="27" rx="6" fill="#60B5FF" fill-opacity=".075" stroke="#60B5FF" stroke-opacity=".32"/><text x="220.04999999999998" y="109.5" text-anchor="middle">Active Directory</text>
+<rect x="18" y="126" width="216.60000000000005" height="27" rx="6" fill="#60B5FF" fill-opacity=".075" stroke="#60B5FF" stroke-opacity=".32"/><text x="126.30000000000003" y="144.5" text-anchor="middle">Linux (Ubuntu, Fedora, Mint)</text><rect x="241.60000000000005" y="126" width="65" height="27" rx="6" fill="#60B5FF" fill-opacity=".075" stroke="#60B5FF" stroke-opacity=".32"/><text x="274.1" y="144.5" text-anchor="middle">macOS</text>
+<rect x="18" y="161" width="116.99999999999999" height="27" rx="6" fill="#60B5FF" fill-opacity=".075" stroke="#60B5FF" stroke-opacity=".32"/><text x="76.5" y="179.5" text-anchor="middle">Windows 10/11</text><rect x="142" y="161" width="152.29999999999998" height="27" rx="6" fill="#60B5FF" fill-opacity=".075" stroke="#60B5FF" stroke-opacity=".32"/><text x="218.14999999999998" y="179.5" text-anchor="middle">Servidores &amp; Racks</text>
+<rect x="18" y="196" width="221.00000000000006" height="27" rx="6" fill="#60B5FF" fill-opacity=".075" stroke="#60B5FF" stroke-opacity=".32"/><text x="128.50000000000003" y="214.5" text-anchor="middle">Ambientes de Missão Crítica</text>
+<rect x="18" y="231" width="188.19999999999993" height="27" rx="6" fill="#60B5FF" fill-opacity=".075" stroke="#60B5FF" stroke-opacity=".32"/><text x="112.09999999999997" y="249.5" text-anchor="middle">Supercomputação (INPE)</text>
+</g></g></svg>

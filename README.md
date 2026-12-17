@@ -47,25 +47,15 @@
   <img src="assets/quote-arsenal.svg" width="100%" alt="Cada script, uma defesa" />
 </p>
 
-◆ **INFRAESTRUTURA &amp; REDES**<br>
-<kbd>Cisco Switching &amp; Routing</kbd> <kbd>TCP/IP</kbd> <kbd>DNS</kbd> <kbd>DHCP</kbd> <kbd>VLAN &amp; Trunking</kbd> <kbd>Spanning-Tree (STP)</kbd> <kbd>Cabeamento Estruturado</kbd> <kbd>Fibra Óptica</kbd> <kbd>OTDR Anritsu MT9085A</kbd> <kbd>CFTV IP (Hikvision / VMS)</kbd> <kbd>Telefonia IP</kbd> <kbd>Wireshark</kbd>
+<p align="center">
+  <img src="assets/arsenal-redes.svg" width="49%" alt="INFRAESTRUTURA &amp; REDES — Cisco Switching &amp; Routing · TCP/IP · DNS · DHCP · VLAN &amp; Trunking · Spanning-Tree (STP) · Cabeamento Estruturado · Fibra Óptica · OTDR Anritsu MT9085A · CFTV IP (Hikvision / VMS) · Telefonia IP · Wireshark" />
+  <img src="assets/arsenal-sistemas.svg" width="49%" alt="SISTEMAS &amp; DATA CENTER — Windows Server · Active Directory · Linux (Ubuntu, Fedora, Mint) · Windows 10/11 · macOS · Servidores &amp; Racks · Ambientes de Missão Crítica · Supercomputação (INPE)" />
+</p>
 
-<br><br>
-
-◆ **SISTEMAS &amp; DATA CENTER**<br>
-<kbd>Windows Server</kbd> <kbd>Active Directory</kbd> <kbd>Linux (Ubuntu, Fedora, Mint)</kbd> <kbd>Windows 10/11</kbd> <kbd>macOS</kbd> <kbd>Servidores &amp; Racks</kbd> <kbd>Ambientes de Missão Crítica</kbd> <kbd>Supercomputação (INPE)</kbd>
-
-<br><br>
-
-◆ **OBSERVABILIDADE &amp; CIBERSEGURANÇA**<br>
-<kbd>Zabbix</kbd> <kbd>Grafana</kbd> <kbd>Hardening de Servidores</kbd> <kbd>Análise de Logs</kbd> <kbd>Network Scanning (Nmap)</kbd> <kbd>Cyber Threat Management (Cisco)</kbd> <kbd>Segurança de Dados</kbd> <kbd>SOC Telemetry</kbd> <kbd>HackTheBox</kbd>
-
-<br><br>
-
-◆ **AUTOMAÇÃO &amp; DESENVOLVIMENTO**<br>
-<kbd>Python (Netmiko, Scapy, NumPy, Pandas)</kbd> <kbd>Bash Scripting</kbd> <kbd>PowerShell</kbd> <kbd>JavaScript (ES6+)</kbd> <kbd>Three.js WebGL</kbd> <kbd>IA Generativa &amp; Multi-Agentes</kbd> <kbd>Git</kbd> <kbd>GitHub Actions CI/CD</kbd> <kbd>Claude</kbd> <kbd>Codex</kbd> <kbd>Antigravity</kbd>
-
-<br>
+<p align="center">
+  <img src="assets/arsenal-seguranca.svg" width="49%" alt="OBSERVABILIDADE &amp; CIBERSEGURANÇA — Zabbix · Grafana · Hardening de Servidores · Análise de Logs · Network Scanning (Nmap) · Cyber Threat Management (Cisco) · Segurança de Dados · SOC Telemetry · HackTheBox" />
+  <img src="assets/arsenal-automacao.svg" width="49%" alt="AUTOMAÇÃO &amp; DESENVOLVIMENTO — Python (Netmiko, Scapy, NumPy, Pandas) · Bash Scripting · PowerShell · JavaScript (ES6+) · Three.js WebGL · IA Generativa &amp; Multi-Agentes · Git · GitHub Actions CI/CD · Claude · Codex · Antigravity" />
+</p>
 
 <!-- SEÇÃO 03: DEPLOYMENTS -->
 <img src="assets/header-03-deployments.svg" width="100%" alt="03 // DEPLOYMENTS" />
