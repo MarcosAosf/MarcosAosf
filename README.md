@@ -75,6 +75,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/MarcosAosf/AntiCyberVirus"><img src="assets/project-AntiCyberVirus.svg" width="49%" alt="AntiCyberVirus — Em construção. Antivírus experimental para Windows com análise local de arquivos." /></a>
   <a href="https://github.com/MarcosAosf/netpulse-3d"><img src="assets/project-netpulse-3d.svg" width="49%" alt="NetPulse-3D — Topologia de redes em 3D com telemetria em tempo real para ambientes cloud." /></a>
 </p>
 
