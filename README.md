@@ -89,13 +89,6 @@
   <br><a href="https://github.com/MarcosAosf?tab=repositories">Ver todos os repositórios →</a>
 </p>
 
-<details>
-<summary>Infraestrutura CFTV IP e fibra óptica — Campus INPE</summary>
-
-Implantação de videomonitoramento IP corporativo em campus de ~11,6M m²: câmeras Hikvision, enlaces ópticos, racks, parametrização de VMS, rotinas de auditoria e 99.9% uptime.
-
-</details>
-
 <br>
 
 <!-- SEÇÃO 04: FORMAÇÃO & CREDENCIAIS -->
