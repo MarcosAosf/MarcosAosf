@@ -63,7 +63,7 @@
 <br><br>
 
 ◆ **AUTOMAÇÃO &amp; DESENVOLVIMENTO**<br>
-<kbd>Python (Netmiko, Scapy, NumPy, Pandas)</kbd> <kbd>Bash Scripting</kbd> <kbd>PowerShell</kbd> <kbd>JavaScript (ES6+)</kbd> <kbd>Three.js WebGL</kbd> <kbd>IA Generativa &amp; Multi-Agentes</kbd> <kbd>Git</kbd> <kbd>GitHub Actions CI/CD</kbd>
+<kbd>Python (Netmiko, Scapy, NumPy, Pandas)</kbd> <kbd>Bash Scripting</kbd> <kbd>PowerShell</kbd> <kbd>JavaScript (ES6+)</kbd> <kbd>Three.js WebGL</kbd> <kbd>IA Generativa &amp; Multi-Agentes</kbd> <kbd>Git</kbd> <kbd>GitHub Actions CI/CD</kbd> <kbd>Claude</kbd> <kbd>Codex</kbd> <kbd>Antigravity</kbd>
 
 <br>
 
