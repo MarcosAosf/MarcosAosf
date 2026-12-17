@@ -11,7 +11,7 @@
 <circle class="halo" cx="368" cy="54" r="31" fill="#7C3AED" opacity=".5"/>
 <path transform="translate(348 34)" d="M20 2 35 8V18Q35 30 20 38Q5 30 5 18V8Z M12 19l6 6 10-12" fill="none" stroke="#D8B4FE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <g font-family="Consolas,monospace">
-<text x="20" y="28" fill="#C084FC" font-size="12" letter-spacing="1.3">05 // SEGURANÇA</text>
+<text x="20" y="28" fill="#C084FC" font-size="12" letter-spacing="1.3">04 // SEGURANÇA</text>
 <g font-family="Segoe UI,Arial,sans-serif">
 <text x="19" y="58" font-size="23" font-weight="700" fill="#F5F3FF">bash-hardening</text>
 <text x="20" y="84" font-size="15" fill="#CBD5E1">Auditoria de servidores Linux, análise<tspan x="20" dy="20">de logs e gestão de regras de firewall.</tspan></text>

@@ -75,7 +75,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/MarcosAosf/netops-autopilot"><img src="assets/project-netops-autopilot.svg" width="49%" alt="NetOps-AutoPilot — Automação de redes multivendor com backup e comparação de configurações." /></a>
   <a href="https://github.com/MarcosAosf/netpulse-3d"><img src="assets/project-netpulse-3d.svg" width="49%" alt="NetPulse-3D — Topologia de redes em 3D com telemetria em tempo real para ambientes cloud." /></a>
 </p>
 
